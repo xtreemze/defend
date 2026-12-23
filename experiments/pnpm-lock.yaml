@@ -34,25 +34,25 @@ importers:
         version: 7.0.2
       vite:
         specifier: 8.3.2
-        version: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+        version: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
       vitest:
         specifier: 5.0.3
-        version: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+        version: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
 
   storybook:
     devDependencies:
       '@storybook/addon-vitest':
         specifier: 10.6.1
-        version: 10.6.1(@vitest/browser-playwright@5.0.3)(@vitest/browser@5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3))(@vitest/runner@4.1.11)(react@19.2.8)(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vitest@5.0.3)
+        version: 10.6.1(@vitest/browser-playwright@5.0.3)(@vitest/browser@5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3))(@vitest/runner@4.1.11)(react@19.2.8)(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vitest@5.0.3)
       '@storybook/html-vite':
         specifier: 10.6.1
-        version: 10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+        version: 10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       '@types/node':
-        specifier: 24.10.0
-        version: 24.10.0
+        specifier: 26.6.12
+        version: 26.6.12
       '@vitest/browser-playwright':
         specifier: 5.0.3
-        version: 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)
+        version: 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)
       playwright:
         specifier: 1.63.0
         version: 1.63.0
@@ -64,10 +64,10 @@ importers:
         version: 7.0.2
       vite:
         specifier: 8.3.2
-        version: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+        version: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
       vitest:
         specifier: 5.0.3
-        version: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+        version: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
 
 packages:
 
@@ -1422,8 +1422,8 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  '@types/node@24.10.0':
-    resolution: {integrity: sha512-qzQZRBqkFsYyaSWXuEHc2WR9c0a0CXwiE5FWUvn7ZM+vdy1uZLfCunD38UzhuB7YN/J11ndbDBcTmOdxJo9Q7A==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react-dom@19.2.7':
     resolution: {integrity: sha512-I8bPpDLcHBv1qiIiXDCy71Rt8eQDKJP0sMSWJphDdAcdqiJ1sGpZamavoEIRZmYzjia9LuEb2HlYdDpmoENpvQ==}
@@ -2051,8 +2051,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  undici-types@7.16.0:
-    resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   use-sync-external-store@1.6.0:
     resolution: {integrity: sha512-Pp6GSwGP/NrPIrxVFAIkOQeyw8lFenOHijQWkUTrDvrF4ALqylP2C/KCkeS9dpUM3KvYRQhna5vt7IL95+ZQ9w==}
@@ -3828,33 +3828,33 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@storybook/addon-vitest@10.6.1(@vitest/browser-playwright@5.0.3)(@vitest/browser@5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3))(@vitest/runner@4.1.11)(react@19.2.8)(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vitest@5.0.3)':
+  '@storybook/addon-vitest@10.6.1(@vitest/browser-playwright@5.0.3)(@vitest/browser@5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3))(@vitest/runner@4.1.11)(react@19.2.8)(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vitest@5.0.3)':
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.1.0(react@19.2.8)
       storybook: 10.6.1(@types/react@19.2.18)(react@19.2.8)
     optionalDependencies:
-      '@vitest/browser': 5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)
-      '@vitest/browser-playwright': 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)
+      '@vitest/browser': 5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)
+      '@vitest/browser-playwright': 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)
       '@vitest/runner': 4.1.11
-      vitest: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      vitest: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
     transitivePeerDependencies:
       - react
 
-  '@storybook/builder-vite@10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))':
+  '@storybook/builder-vite@10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))':
     dependencies:
       storybook: 10.6.1(@types/react@19.2.18)(react@19.2.8)
       ts-dedent: 2.3.0
-      vite: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+      vite: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
 
   '@storybook/global@5.0.0': {}
 
-  '@storybook/html-vite@10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))':
+  '@storybook/html-vite@10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))':
     dependencies:
-      '@storybook/builder-vite': 10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      '@storybook/builder-vite': 10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       '@storybook/html': 10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))
       storybook: 10.6.1(@types/react@19.2.18)(react@19.2.8)
-      vite: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+      vite: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
 
   '@storybook/html@10.6.1(storybook@10.6.1(@types/react@19.2.18)(react@19.2.8))':
     dependencies:
@@ -3912,9 +3912,9 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@types/node@24.10.0':
+  '@types/node@26.6.12':
     dependencies:
-      undici-types: 7.16.0
+      undici-types: 8.9.0
 
   '@types/react-dom@19.2.7(@types/react@19.2.18)':
     dependencies:
@@ -3984,30 +3984,30 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/browser-playwright@5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)':
+  '@vitest/browser-playwright@5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)':
     dependencies:
-      '@vitest/browser': 5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)
-      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      '@vitest/browser': 5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)
+      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       playwright: 1.63.0
       tinyrainbow: 3.1.1
-      vitest: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      vitest: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)':
+  '@vitest/browser@5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       '@vitest/ui': 5.0.3(vitest@5.0.3)
       '@vitest/utils': 5.0.3
       magic-string: 1.4.2
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.1.1
-      vitest: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      vitest: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       ws: 8.21.3
     transitivePeerDependencies:
       - bufferutil
@@ -4023,14 +4023,14 @@ snapshots:
       chai: 5.3.3
       tinyrainbow: 2.0.0
 
-  '@vitest/mocker@5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))':
+  '@vitest/mocker@5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.3
       estree-walker: 3.0.3
       magic-string: 1.4.2
     optionalDependencies:
-      vite: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+      vite: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
 
   '@vitest/pretty-format@3.2.4':
     dependencies:
@@ -4065,7 +4065,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.1.1
-      vitest: 5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      vitest: 5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
 
   '@vitest/utils@3.2.4':
     dependencies:
@@ -4524,7 +4524,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  undici-types@7.16.0: {}
+  undici-types@8.9.0: {}
 
   use-sync-external-store@1.6.0(react@19.2.8):
     dependencies:
@@ -4535,7 +4535,7 @@ snapshots:
       lodash.debounce: 4.0.8
       react: 19.2.8
 
-  vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2):
+  vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4543,14 +4543,14 @@ snapshots:
       rolldown: 1.2.12
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.10.0
+      '@types/node': 26.6.12
       esbuild: 0.28.2
       fsevents: 2.3.3
 
-  vitest@5.0.3(@types/node@24.10.0)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2)):
+  vitest@5.0.3(@types/node@26.6.12)(@vitest/browser-playwright@5.0.3)(@vitest/ui@5.0.3)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))
+      '@vitest/mocker': 5.0.3(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))
       chai: 6.2.2
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4561,11 +4561,11 @@ snapshots:
       tinybench: 6.2.0
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.2(@types/node@24.10.0)(esbuild@0.28.2)
+      vite: 8.3.2(@types/node@26.6.12)(esbuild@0.28.2)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 24.10.0
-      '@vitest/browser-playwright': 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@24.10.0)(esbuild@0.28.2))(vitest@5.0.3)
+      '@types/node': 26.6.12
+      '@vitest/browser-playwright': 5.0.3(playwright@1.63.0)(vite@8.3.2(@types/node@26.6.12)(esbuild@0.28.2))(vitest@5.0.3)
       '@vitest/ui': 5.0.3(vitest@5.0.3)
     transitivePeerDependencies:
       - msw
