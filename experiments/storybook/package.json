@@ -16,11 +16,11 @@
     "@storybook/addon-vitest": "10.6.1",
     "@storybook/html-vite": "10.6.1",
     "@types/node": "24.10.0",
-    "@vitest/browser-playwright": "5.0.3",
-    "playwright": "1.63.0",
+    "@vitest/browser-playwright": "5.1.2",
+    "playwright": "1.66.1",
     "storybook": "10.6.1",
     "typescript": "7.0.2",
-    "vite": "8.3.2",
-    "vitest": "5.0.3"
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
   }
 }
