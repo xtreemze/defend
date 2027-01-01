@@ -230,6 +230,8 @@ jobs:
             if (!journeyResponse || journeyResponse.status() >= 400) {
               throw new Error(`journey: HTTP ${journeyResponse?.status() ?? 'no response'}`);
             }
+            await journey.getByRole('link', { name: /Deterministic arena/i }).click();
+            await journey.waitForURL(/\/arena\.html$/);
             await journey.waitForSelector('[data-preview-intro]', { state: 'visible', timeout: 15_000 });
             await journey.getByRole('link', { name: /Towers & Terrain/ }).click();
             await journey.waitForURL(/\/tower-terrain\.html$/);
