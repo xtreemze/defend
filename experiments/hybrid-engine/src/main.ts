@@ -172,6 +172,12 @@ async function main(): Promise<void> {
   const keydown = (event: KeyboardEvent): void => {
     const target = event.target;
     if (
+      event.defaultPrevented ||
+      event.isComposing ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.altKey ||
+      (target instanceof HTMLElement && target.isContentEditable) ||
       target instanceof HTMLInputElement ||
       target instanceof HTMLTextAreaElement ||
       target instanceof HTMLSelectElement ||
@@ -183,9 +189,10 @@ async function main(): Promise<void> {
 
     if (event.code === "Space") {
       event.preventDefault();
-      togglePaused();
+      if (!event.repeat) togglePaused();
       return;
     }
+    if (event.repeat) return;
     if (event.key.toLowerCase() === "r") {
       location.reload();
       return;
